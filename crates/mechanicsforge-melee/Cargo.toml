@@ -1,0 +1,10 @@
+[package]
+name = "mechanicsforge-melee"
+description = "The rules of a close fight: sides, guards, timing, breath and dice. The numbers come from a pack."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
